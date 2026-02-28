@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio - Abebb</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Orbitron',sans-serif;}
+body{
+    background: radial-gradient(ellipse at bottom,#0b0c2a 0%,#000 100%);
+    color:white;text-align:center;overflow-x:hidden;
+}
+
+/* Galaxy Background */
+body::before{
+    content:"";position:fixed;width:200%;height:200%;
+    background:transparent url("https://www.transparenttextures.com/patterns/stardust.png") repeat;
+    animation:moveStars 150s linear infinite;
+    opacity:0.4;z-index:-1;
+}
+@keyframes moveStars{
+    from{transform:translate(0,0)}
+    to{transform:translate(-800px,-800px)}
+}
+
+header{padding:100px 20px 60px;}
+header h1{
+    font-size:48px;font-weight:800;
+    background:linear-gradient(90deg,#8a2be2,#00ffff,#ff00ff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+section{padding:40px 20px}
+.card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(20px);
+    padding:35px;border-radius:20px;
+    max-width:650px;margin:25px auto;
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px #00ffff;
+}
+
+a.contact-link{
+    color:#00ffff;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+a.contact-link:hover{
+    text-shadow:0 0 10px #00ffff;
+}
+
+footer{padding:30px;font-size:14px;opacity:0.6}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>welcome to Abebb website</h1>
+    <p>
+        Aku cuma manusia biasa yang diciptakan oleh Tuhan dan suatu saat akan kembali kepada Tuhan.
+    </p>
+</header>
+
+<section>
+
+<div class="card">
+    <h2>Tentang Saya</h2>
+    <p>Pribadi fleksibel dan cepat belajar.</p>
+</div>
+
+<div class="card">
+    <h2>Keahlian</h2>
+    <p>"Apa saja bisa, asal ada contohnya."</p>
+</div>
+
+<div class="card">
+    <h2>Kontak</h2>
+
+    <p>
+        WhatsApp:
+        <a class="contact-link"
+           href="https://wa.me/6283144553158"
+           target="_blank">
+           6283144553158
+        </a>
+    </p>
+
+    <p>
+        Instagram:
+        <a class="contact-link"
+           href="https://instagram.com/alphabloww___"
+           target="_blank">
+           @alphabloww___
+        </a>
+    </p>
+
+</div>
+
+</section>
+
+<footer>© 2026 Abebb. All rights reserved.</footer>
+
+</body>
+</html>
